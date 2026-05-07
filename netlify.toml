@@ -1,0 +1,11 @@
+[[headers]]
+  for = "/*"
+    [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Headers = "*"
+    Access-Control-Allow-Methods = "*"
+[[redirects]]
+  from = "/*"
+  to = "http://114.67.203.179:4000/:splat"
+  status = 200
+  force = true
